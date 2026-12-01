@@ -1,4 +1,3 @@
-# analise-exploratoria-crop-recommendation
 # Análise Exploratória e Modelagem Estatística: Crop Recommendation
 
 Projeto final do curso de Introdução à Ciência de Dados (Grupo PANDA, UFSCar/UNESP).
